@@ -19,7 +19,7 @@ GM Crypto! is a small team that researches, builds and ships crypto dapps, and t
 
 | Cup | What it is | Status |
 | :-- | :-- | :-- |
-| **GM Crypto! app** | One cheerful page for your crypto morning: prices, network fees, calendar, portfolio and a daily gm | Brewing |
+| **GM Crypto! app** | One cheerful page for your crypto morning: prices, network fees, calendar, portfolio and a daily gm | [Live](https://gmcrypto.work) |
 | **Hackathon dapps** | Each one gets its own cup here, with a live link and source code | Next up |
 
 ## Behind the counter
